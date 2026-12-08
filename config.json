@@ -1,0 +1,31 @@
+
+{
+    "baud_rate": 115200,
+    "playback_speed": 1.0,
+    "transpose": 0,
+    "channel": null,
+
+    "pulse_ms": 150,
+    "min_pulse_ms": 50,
+    "max_pulse_ms": 250,
+    "rest_ms": 50,
+    "velocity_control": false,
+
+    "water_delay_ms": 200,
+    "solenoid_delay_ms": {},
+
+    "note_mapping": {
+        "60": 1,
+        "61": 2,
+        "62": 3,
+        "63": 4,
+        "64": 5,
+        "65": 6,
+        "66": 7,
+        "67": 8,
+        "68": 9,
+        "69": 10,
+        "70": 11,
+        "71": 12
+    }
+}
